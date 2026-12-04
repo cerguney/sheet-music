@@ -123,6 +123,7 @@ turkish-glyphs = #`(
     \new Voice = "ezgi" \relative do' {
       \clef treble
       \key do \si-bemol-iki
+      \numericTimeSignature
       \time 2/4
 
       \relative sol' {
