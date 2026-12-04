@@ -1,10 +1,10 @@
 \version "2.26.0"
 
-#(define-public KOMA 1/9)
+%#(define-public KOMA 1/9)
 #(define-public BAKIYE 4/9)
 #(define-public KUCUK 5/9)
-#(define-public BUYUKMUCENNEB 8/9)
-#(define-public TANINI 1)
+%#(define-public BUYUKMUCENNEB 8/9)
+%#(define-public TANINI 1)
 
 turkish-pitch-names = #`(
   (do  . ,(ly:make-pitch -1 0 NATURAL))
@@ -101,7 +101,9 @@ turkish-glyphs = #`(
 
 \header {
   title = "Maçka Yolları Taşlı"
-  composer = ""
+  composer = "Bahattin Çamurali"
+  arranger = "Yücel Paşmakçı"
+  subtitle = "Sürmene"
   tagline = ##f
 }
 
@@ -116,11 +118,11 @@ turkish-glyphs = #`(
         do8 sibb do sibb |
         la sol re'4 |
         do8 sibb do sibb |
-        re re re4 |
+        re re re4 \bar ":|.|:"
         do8 re re re |
         re re do sibb |
         do sibb do sibb
-        re re re4
+        re re re4 \bar ":|."
       }
     }
 
