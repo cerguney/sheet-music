@@ -1,8 +1,8 @@
 \version "2.26.0"
 
 % tezene okları tanımlamaları
-n = ^\markup { \bold "↓" } % Altan tezene (yukarı yön)
-u = ^\markup { \bold "↑" } % Üstten tezene (aşağı yön)
+u = ^\markup { \bold "↓" } % Altan tezene (yukarı yön)
+n = ^\markup { \bold "↑" } % Üstten tezene (aşağı yön)
 
 %#(define-public KOMA 1/9)
 #(define-public BAKIYE 4/9)
@@ -134,10 +134,10 @@ turkish-glyphs = #`(
         \override Fingering.direction = #DOWN
         \override Fingering.padding = #1.2
 
-        do8-5\n sibb-2\u do-5 sibb-2 |
-        la-1 sol-0 re'4-0\n |
+        do8-5\u sibb-2\n do-5 sibb-2 |
+        la-1 sol-0 re'4-0\u |
         do8-5 sibb-2 do-5 sibb-2 |
-        <la la mi'>\n <la la mi'>\u <la la mi'>4\n \bar ":|.|:"
+        <la la mi'>\u <la la mi'>\n <la la mi'>4\u \bar ":|.|:"
         do8-5 re-0 re-0 re-0 |
         re-0 re-0 do-5 sibb-2 |
         do-5 sibb-2 do-5 sibb-2
