@@ -134,20 +134,16 @@ turkish-glyphs = #`(
         \override Fingering.direction = #DOWN
         \override Fingering.padding = #1.2
 
-        do8-5\u re-0\n mi-1\u mi-1\n re4\u mi\u |
-        la-1 sol-0 re'4-0\n |
-        do8-5 sibb-2 do-5 sibb-2 |
-        <la la mi'>\n <la la mi'>\u <la la mi'>4\n \bar ":|.|:"
-        do8-5 re-0 re-0 re-0 |
-        re-0 re-0 do-5 sibb-2 |
-        do-5 sibb-2 do-5 sibb-2
-        <la la mi'> <la la mi'> <la la mi'>4 \bar ":|."
+        do8\u re\n mi\u mi\n re4\u mi\u |
+        do4 re8 re sibb4 do \bar ":|.|:"
+        sol'8 sol mi mi re4 mi |
+        do re8 re sibb4 do \bar ":|."
       }
     }
 
     \new Lyrics \lyricsto "ezgi" {
-      Maç ka yol la rı taş lı Ge li yor ka lem kaş lı
-      Ne ol du yav rum sa na _ Böy le göz le rin yaş lı
+      Bil me şu fe le ğin ben de ne si var
+      Her git ti ğim yer de gül is ter ben den
     }
   >>
 }
