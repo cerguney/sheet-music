@@ -120,14 +120,14 @@ turkish-glyphs = #`(
       \time 2/4
 
       \relative sol' {
-        do8 sibb do sibb |
-        la sol re'4 |
-        do8 sibb do sibb |
-        re re re4 \bar ":|.|:"
-        do8 re re re |
-        re re do sibb |
-        do sibb do sibb
-        re re re4 \bar ":|."
+        do8-5 sibb-2 do-5 sibb-2 |
+        la-1 sol-0 re'4-0 |
+        do8-5 sibb-2 do-5 sibb-2 |
+        re-0 re-0 re4-0 \bar ":|.|:"
+        do8-5 re-0 re-0 re-0 |
+        re-0 re-0 do-5 sibb-2 |
+        do-5 sibb-2 do-5 sibb-2
+        re-0 re-0 re4-0 \bar ":|."
       }
     }
 
