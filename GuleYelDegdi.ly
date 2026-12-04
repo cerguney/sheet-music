@@ -113,10 +113,10 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Penceresi Cam Cama Muallim"
-  composer = "Yöre Ekibi"
-  arranger = "TRT THM MD."
-  subtitle = "Orta Anadolu"
+  title = "Güle Yel Değdi"
+  composer = "Hasret Gültekin"
+  arranger = ""
+  subtitle = "Sivas"
   tagline = ##f
 }
 
@@ -124,9 +124,9 @@ turkish-glyphs = #`(
   \new Staff <<
     \new Voice = "ezgi" \relative sol' {
       \clef treble
-      \key do \si-bemol-iki
+      \key do \si-bemol
       \numericTimeSignature
-      \time 2/4
+      \time 4/4
 
       % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
       \override TextScript.padding = #1.2
@@ -135,18 +135,11 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      do8 re mi mi |
-      re re mi4 |
-      do8 mi re4 \bar ":|.|:"
-      \repeat volta 2 {
-        do8 re re do |
-        sibb sibb do4 |
-      }
-      \alternative {
-        { la8 la do4 |}
-        { <la la mi'>8 <la la mi'> <la la mi'>4 |}
-      }
-      \bar "|."
+      mi'8 mi16 re re8 re16 do re8 re16 do do sib sib la |
+      la8 mi16 re re8 fa16 mi mi4 la16 sib do re |
+      mi8 mi16 re re8 re16 do re8 re16 do do sib sib la |
+      la si do sib sib re do sib la8. la16 la la la8 \bar ":|.|:"
+      \bar ":|."
     }
 
     \new Lyrics \lyricsto "ezgi" {
