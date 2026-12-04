@@ -1,8 +1,8 @@
 \version "2.26.0"
 
 % tezene okları tanımlamaları
-u = ^\markup { \bold "↓" } % Üstten tezene (aşağı yön)
-n = ^\markup { \bold "↑" } % Alttan tezene (yukarı yön)
+n = ^\markup { \bold "↓" } % Altan tezene (yukarı yön)
+u = ^\markup { \bold "↑" } % Üstten tezene (aşağı yön)
 
 %#(define-public KOMA 1/9)
 #(define-public BAKIYE 4/9)
