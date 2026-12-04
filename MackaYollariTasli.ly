@@ -61,6 +61,7 @@ turkish-glyphs = #`(
 
 \paper {
   property-defaults.alteration-glyph-name-alist = \turkish-glyphs
+  system-system-spacing.basic-distance = #15
 }
 
 #(define (trt-accidental-stencil grob)
@@ -134,13 +135,13 @@ turkish-glyphs = #`(
         \override Fingering.padding = #1.2
 
         do8-5\u sibb-2\n do-5 sibb-2 |
-        la-1 sol-0 re'4-0 |
+        la-1 sol-0 re'4-0\u |
         do8-5 sibb-2 do-5 sibb-2 |
-        re-0 re-0 re4-0 \bar ":|.|:"
+        la-0 la-0 la4-0 \bar ":|.|:"
         do8-5 re-0 re-0 re-0 |
         re-0 re-0 do-5 sibb-2 |
         do-5 sibb-2 do-5 sibb-2
-        re-0 re-0 re4-0 \bar ":|."
+        la-0 la-0 la4-0 \bar ":|."
       }
     }
 
