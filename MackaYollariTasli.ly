@@ -134,10 +134,10 @@ turkish-glyphs = #`(
         \override Fingering.direction = #DOWN
         \override Fingering.padding = #1.2
 
-        do8-5\u sibb-2\n do-5 sibb-2 |
+        do8-5\n sibb-2\u do-5 sibb-2 |
         la-1 sol-0 re'4-0\u |
         do8-5 sibb-2 do-5 sibb-2 |
-        <la la mi'>\u <la la mi'>\n <la la mi'>4\n \bar ":|.|:"
+        <la la mi'>\n <la la mi'>\u <la la mi'>4\n \bar ":|.|:"
         do8-5 re-0 re-0 re-0 |
         re-0 re-0 do-5 sibb-2 |
         do-5 sibb-2 do-5 sibb-2
