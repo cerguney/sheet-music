@@ -1,10 +1,10 @@
 \version "2.26.0"
 
-% Define 1/9 alterations.
+% define 1/9 alterations.
 #(define-public KOMA 1/9)
 #(define-public BAKIYE 4/9)
 
-% Define pitch names
+% define pitch names
 makamPitchNames = #`(
   (do . ,(ly:make-pitch -1 0 NATURAL))
   (re . ,(ly:make-pitch -1 1 NATURAL))
@@ -21,25 +21,28 @@ makamPitchNames = #`(
   (sibb . ,(ly:make-pitch -1 6 (- BAKIYE)))  
 )
 
-% set pitch names.
+% set pitch names
 #(set! language-pitch-names
-       (append language-pitch-names
-               (list `(turkishdoremi . ,makamPitchNames))))
+  (append language-pitch-names
+    (list `(turkishdoremi . ,makamPitchNames))
+  )
+)
+
 \language "turkishdoremi"
 
-turkishGlyphs = #`(       
-       (4/9 . "accidentals.sharp")
-       (1/9 . "accidentals.sharp.slashslash.stem")
-       (0 . "accidentals.natural")
-       (-1/9 . "accidentals.mirroredflat")
-       (-4/9 . "accidentals.flat.slash")
+turkish-glyphs = #`(
+  (4/9 . "accidentals.sharp")
+  (1/9 . "accidentals.sharp")
+  (0 . "accidentals.natural")
+  (-1/9 . "accidentals.flat")
+  (-4/9 . "accidentals.flat")
 )
 
 \paper {
-  property-defaults.alteration-glyph-name-alist = \turkishGlyphs
+  property-defaults.alteration-glyph-name-alist = \turkish-glyphs
 }
 
-siBemolIki = #`(
+si-bemol-iki = #`(
   (0 . ,NATURAL)
   (1 . ,NATURAL)
   (2 . ,NATURAL)
@@ -49,6 +52,34 @@ siBemolIki = #`(
   (6 . ,(- BAKIYE))
 )
 
+% bemol ve diyez 2 çizim fonksiyonu
+#(define (bemol-diyez-iki grob)
+  (let* ((alt (ly:grob-property grob 'alteration)))
+    (if (equal? alt -4/9)
+      (grob-interpret-markup grob
+        #{
+          \markup {
+            \combine
+            \musicglyph "accidentals.flat"
+            \translate #'(0.4 . 1.4) \fontsize #-5 \bold "2"
+          }
+        #}
+      )
+      (if (equal? alt 4/9)
+        (grob-interpret-markup grob
+          #{
+            \markup {
+              \combine
+              \musicglyph "accidentals.sharp"
+              \translate #'(0.8 . 1.4) \fontsize #-5 \bold "2"
+            }
+          #}
+        )
+        (ly:accidental-interface::print grob)
+      )
+    )
+  )
+)
 
 \header {
   title = "Hüseyni Saz Semaisi"
@@ -65,6 +96,11 @@ siBemolIki = #`(
 
 \layout {
   indent = 0
+  \context {
+    \Score
+    \override Accidental.stencil = #bemol-diyez-iki
+    \override KeySignature.stencil = #ly:key-signature-interface::print
+  }
 }
 
 \midi {}
