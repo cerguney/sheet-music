@@ -110,8 +110,10 @@ turkish-glyphs = #`(
     \new Voice = "ezgi" \relative do' {
       \clef treble
       \key do \si-bemol-iki
-      \time 9/8
-      sol8[ la] sibb8[ do] re8[ mi] fadd8[ sol la] |
+      \time 2/4
+
+      do si 
+      %sol8[ la] sibb8[ do] re8[ mi] fadd8[ sol la] |
     }
     \new Lyrics \lyricsto "ezgi" {
       Üs -- kü -- dar'a gi -- der i -- ken al -- dı
