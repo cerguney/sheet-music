@@ -135,17 +135,18 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      mi'8 mi16 re re8 re16 do re8 re16 do do sib sib la |
-      la8 mi16 re re8 fa16 mi mi4 la16 sib do re |
+      mi'8\u mi16\u re\n re8 re16 do re8 re16 do do sib sib la |
+      la8-0 mi'16 re re8 fa16 mi mi4 la,16 sib do re |
       mi8 mi16 re re8 re16 do re8 re16 do do sib sib la |
-      la sib do sib sib re do sib <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8 \bar ":|.|:"
+      la sib do sib sib re do sib <la la mi'>8.\u-0-1-1 <la la mi'>16\n~<la la mi'> <la la mi'>\n <la la mi'>8\u \bar ":|.|:"
       la16 sib do sib sib re do sib <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8 |
-      re8 re16 do do8 mi16 re <la la re>8. <la la re>16~<la la re> <la la re> <la la re>8 \bar ":|.|:"
+      re8 re16 do do8 mi16 re <la la re>8.-0-1-0 <la la re>16~<la la re> <la la re> <la la re>8 \bar ":|.|:"
     }
 
     \new Lyrics \lyricsto "ezgi" {
-      Pen ce re si cam ca ma Mu al lim
-      Se lam ver dim am ca ma Mu al lim
+      \repeat unfold 49 { \skip 1 } 
+      Gü le _ _ yel değ _ _ di _ _ _
+      Gü neş _ o lur _ sa _ _ _
     }
   >>
 }
