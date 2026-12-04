@@ -141,7 +141,7 @@ turkish-glyphs = #`(
         do8-5 re-0 re-0 re-0 |
         re-0 re-0 do-5 sibb-2 |
         do-5 sibb-2 do-5 sibb-2
-        <la la mi'>\u <la la mi'>\n <la la mi'>4\n \bar ":|."
+        <la la mi'> <la la mi'> <la la mi'>4 \bar ":|."
       }
     }
 
