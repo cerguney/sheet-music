@@ -1,8 +1,8 @@
 \version "2.26.0"
 
 % tezene okları tanımlamaları
-n = ^\markup { \bold "↓" } % Altan tezene (yukarı yön)
-u = ^\markup { \bold "↑" } % Üstten tezene (aşağı yön)
+u = ^\markup { \bold "↓" } % Altan tezene (yukarı yön)
+n = ^\markup { \bold "↑" } % Üstten tezene (aşağı yön)
 
 %#(define-public KOMA 1/9)
 #(define-public BAKIYE 4/9)
@@ -111,10 +111,10 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Maçka Yolları Taşlı"
-  composer = "Bahattin Çamurali"
-  arranger = "Yücel Paşmakçı"
-  subtitle = "Sürmene"
+  title = "Bilmem Şu Feleğin Bende Nesi Var"
+  composer = "Anonim"
+  arranger = "Ruhi Su"
+  subtitle = "Kahramanmaraş"
   tagline = ##f
 }
 
@@ -123,7 +123,7 @@ turkish-glyphs = #`(
     \new Voice = "ezgi" \relative do' {
       \clef treble
       \key do \si-bemol-iki
-      \time 2/4
+      \time 4/4
 
       \relative sol' {
 
@@ -134,7 +134,7 @@ turkish-glyphs = #`(
         \override Fingering.direction = #DOWN
         \override Fingering.padding = #1.2
 
-        do8-5\n sibb-2\u do-5 sibb-2 |
+        do8-5\u re-0\n mi-1\u mi-1\n re4\u mi\u |
         la-1 sol-0 re'4-0\n |
         do8-5 sibb-2 do-5 sibb-2 |
         <la la mi'>\n <la la mi'>\u <la la mi'>4\n \bar ":|.|:"
