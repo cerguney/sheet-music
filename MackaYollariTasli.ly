@@ -104,7 +104,7 @@ turkish-glyphs = #`(
 
   \context {
     \Lyrics
-    \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #2
+    \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #1
   }
 }
 
@@ -124,6 +124,14 @@ turkish-glyphs = #`(
       \time 2/4
 
       \relative sol' {
+
+        % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
+        \override TextScript.padding = #1.2
+  
+        % Tüm parmak numaralarının (Fingering) notaya uzaklığı
+        \override Fingering.direction = #DOWN
+        \override Fingering.padding = #1.2
+
         do8-5\u sibb-2\n do-5 sibb-2 |
         la-1 sol-0 re'4-0 |
         do8-5 sibb-2 do-5 sibb-2 |
