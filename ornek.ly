@@ -53,7 +53,7 @@ si-bemol-iki-anahtarı = #`(
 )
 
 % bemol ve diyez 2 çizim fonksiyonu
-#(define (bemol-diyez-iki grob)
+#(define (bemol-diyez-iki-stencil grob)
   (let* ((alt (ly:grob-property grob 'alteration)))
     (if (equal? alt -4/9)
       (grob-interpret-markup grob
@@ -81,15 +81,25 @@ si-bemol-iki-anahtarı = #`(
   )
 )
 
-#(define (ozel-key-stencil grob)
+%% 2. Anahtar Yanında Bemol 2 Çizimi (KeySignature Stencil)
+#(define (si-bemol-iki-stencil grob)
    (let ((alist (ly:grob-property grob 'alteration-alist)))
+     ;; Eğer donanımda sadece tek bir arıza varsa ve o da -4/9 (Bemol 2) ise:
      (if (and (= (length alist) 1)
               (equal? (cdar alist) -4/9))
          (let* ((staff-pos (ly:key-signature-interface::alteration-positions
-                             (car alist) (ly:grob-property grob 'c0-position) grob)))
-           (ly:stencil-translate-axis
-            (bakiye-iki-markup grob -4/9)
-            (* (car staff-pos) 1/2) Y))
+                             (car alist) (ly:grob-property grob 'c0-position) grob))
+                (bemol-iki (grob-interpret-markup grob
+                             #{
+                               \markup {
+                                 \combine
+                                   \musicglyph "accidentals.flat"
+                                   \translate #'(4/9 . 14/9) \fontsize #-5 \bold "2"
+                               }
+                             #})))
+           ;; Sembolü Si çizgisine dikey olarak hizala
+           (ly:stencil-translate-axis bemol-iki (* (car staff-pos) 1/2) Y))
+         ;; Diğer standart donanımları normal çiz
          (ly:key-signature-interface::print grob))))
 
 \header {
@@ -112,8 +122,8 @@ si-bemol-iki-anahtarı = #`(
   indent = 0
   \context {
     \Score
-    \override Accidental.stencil = #bemol-diyez-iki
-    \override KeySignature.stencil = #ly:key-signature-interface::print
+    \override Accidental.stencil = #bemol-diyez-iki-stencil
+    \override KeySignature.stencil = #si-bemol-iki-stencil
   }
 }
 
