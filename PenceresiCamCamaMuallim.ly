@@ -139,12 +139,12 @@ turkish-glyphs = #`(
       do8 re re do |
       sibb sibb do4 |
       la8 la do4 \bar ":|.|:"
-      <la la mi'>8 <la la mi'> <la la mi'>4 \bar "|
+      <la la mi'>8 <la la mi'> <la la mi'>4 \bar "|."
     }
 
     \new Lyrics \lyricsto "ezgi" {
-      Maç ka yol la rı taş lı Ge li yor ka lem kaş lı
-      Ne ol du yav rum sa na _ Böy le göz le rin yaş lı
+      Pen ce re si cam ca ma Mu al lim
+      Se lam ver dim am ca ma Mu al lim
     }
   >>
 }
