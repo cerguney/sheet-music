@@ -136,10 +136,15 @@ turkish-glyphs = #`(
       do8 re mi mi |
       re re mi4 |
       do8 mi re4 \bar ":|.|:"
-      do8 re re do |
-      sibb sibb do4 |
-      la8 la do4 \bar ":|.|:"
-      <la la mi'>8 <la la mi'> <la la mi'>4 \bar "|."
+      \repeat volta 2 {
+        do8 re re do |
+        sibb sibb do4 |
+      }
+      \alternative {
+        { la8 la do4 |}
+        { <la la mi'>8 <la la mi'> <la la mi'>4 |}
+      }
+      \bar "|."
     }
 
     \new Lyrics \lyricsto "ezgi" {
