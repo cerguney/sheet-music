@@ -135,7 +135,7 @@ turkish-glyphs = #`(
         \override Fingering.padding = #1.2
 
         do8-5\n sibb-2\u do-5 sibb-2 |
-        la-1 sol-0 re'4-0\u |
+        la-1 sol-0 re'4-0\n |
         do8-5 sibb-2 do-5 sibb-2 |
         <la la mi'>\n <la la mi'>\u <la la mi'>4\n \bar ":|.|:"
         do8-5 re-0 re-0 re-0 |
