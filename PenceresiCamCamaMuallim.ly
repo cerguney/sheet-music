@@ -111,10 +111,10 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Maçka Yolları Taşlı"
-  composer = "Bahattin Çamurali"
-  arranger = "Yücel Paşmakçı"
-  subtitle = "Sürmene"
+  title = "Penceresi Cam Cama Muallim"
+  composer = "Yöre Ekibi"
+  arranger = "TRT THM MD."
+  subtitle = "Orta Anadolu"
   tagline = ##f
 }
 
@@ -133,14 +133,13 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      do8-5\u sibb-2\n do-5 sibb-2 |
-      la-1 sol-0 re'4-0\u |
-      do8-5 sibb-2 do-5 sibb-2 |
-      <la la mi'>\u <la la mi'>\n <la la mi'>4\u \bar ":|.|:"
-      do8-5 re-0 re-0 re-0 |
-      re-0 re-0 do-5 sibb-2 |
-      do-5 sibb-2 do-5 sibb-2
-      <la la mi'> <la la mi'> <la la mi'>4 \bar ":|."
+      do8 re mi mi |
+      re re mi4 |
+      do8 mi re4 \bar ":|.|:"
+      do8 re re do |
+      sibb sibb do4 |
+      la8 la do4 \bar ":|.|:"
+      <la la mi'>8 <la la mi'> <la la mi'>4 \bar "|
     }
 
     \new Lyrics \lyricsto "ezgi" {
