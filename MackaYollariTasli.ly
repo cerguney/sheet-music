@@ -120,30 +120,27 @@ turkish-glyphs = #`(
 
 \score {
   \new Staff <<
-    \new Voice = "ezgi" \relative do' {
+    \new Voice = "ezgi" \relative sol' {
       \clef treble
       \key do \si-bemol-iki
       \numericTimeSignature
       \time 2/4
 
-      \relative sol' {
-
-        % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
-        \override TextScript.padding = #1.2
+      % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
+      \override TextScript.padding = #1.2
   
-        % Tüm parmak numaralarının (Fingering) notaya uzaklığı
-        \override Fingering.direction = #DOWN
-        \override Fingering.padding = #1.2
+      % Tüm parmak numaralarının (Fingering) notaya uzaklığı
+      \override Fingering.direction = #DOWN
+      \override Fingering.padding = #1.2
 
-        do8-5\u sibb-2\n do-5 sibb-2 |
-        la-1 sol-0 re'4-0\u |
-        do8-5 sibb-2 do-5 sibb-2 |
-        <la la mi'>\u <la la mi'>\n <la la mi'>4\u \bar ":|.|:"
-        do8-5 re-0 re-0 re-0 |
-        re-0 re-0 do-5 sibb-2 |
-        do-5 sibb-2 do-5 sibb-2
-        <la la mi'> <la la mi'> <la la mi'>4 \bar ":|."
-      }
+      do8-5\u sibb-2\n do-5 sibb-2 |
+      la-1 sol-0 re'4-0\u |
+      do8-5 sibb-2 do-5 sibb-2 |
+      <la la mi'>\u <la la mi'>\n <la la mi'>4\u \bar ":|.|:"
+      do8-5 re-0 re-0 re-0 |
+      re-0 re-0 do-5 sibb-2 |
+      do-5 sibb-2 do-5 sibb-2
+      <la la mi'> <la la mi'> <la la mi'>4 \bar ":|."
     }
 
     \new Lyrics \lyricsto "ezgi" {
