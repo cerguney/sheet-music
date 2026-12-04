@@ -1,5 +1,9 @@
 \version "2.26.0"
 
+% tezene okları tanımlamaları
+u = ^\markup { \bold "↓" } % Üstten tezene (aşağı yön)
+n = ^\markup { \bold "↑" } % Alttan tezene (yukarı yön)
+
 %#(define-public KOMA 1/9)
 #(define-public BAKIYE 4/9)
 #(define-public KUCUK 5/9)
@@ -120,7 +124,7 @@ turkish-glyphs = #`(
       \time 2/4
 
       \relative sol' {
-        do8-5 sibb-2 do-5 sibb-2 |
+        do8-5\u sibb-2\n do-5 sibb-2 |
         la-1 sol-0 re'4-0 |
         do8-5 sibb-2 do-5 sibb-2 |
         re-0 re-0 re4-0 \bar ":|.|:"
