@@ -90,6 +90,7 @@ turkish-glyphs = #`(
        (else (ly:key-signature-interface::print grob)))))
 
 \layout {
+  indent = 0
   \context {
     \Staff
     extraNatural = ##f
