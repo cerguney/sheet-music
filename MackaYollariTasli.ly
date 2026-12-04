@@ -97,6 +97,11 @@ turkish-glyphs = #`(
     \override Accidental.stencil = #trt-accidental-stencil
     \override KeySignature.stencil = #trt-key-stencil
   }
+
+  \context {
+    \Lyrics
+    \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #3
+  }
 }
 
 \header {
