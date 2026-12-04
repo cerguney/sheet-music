@@ -100,7 +100,7 @@ turkish-glyphs = #`(
 
   \context {
     \Lyrics
-    \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #3
+    \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #2
   }
 }
 
