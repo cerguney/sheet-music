@@ -60,6 +60,8 @@ turkish-glyphs = #`(
 )
 
 \paper {
+  %top-margin = 3\cm
+  markup-system-spacing.basic-distance = #30
   property-defaults.alteration-glyph-name-alist = \turkish-glyphs
   system-system-spacing.basic-distance = #15
 }
