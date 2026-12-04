@@ -143,7 +143,7 @@ turkish-glyphs = #`(
     }
 
     \new Lyrics \lyricsto "ezgi" {
-      Bil me şu fe le ğin ben de ne si var
+      Bil mem şu fe le ğin ben de ne si var
       Her git ti ğim yer de gül is ter ben den
     }
   >>
