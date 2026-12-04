@@ -120,31 +120,28 @@ turkish-glyphs = #`(
 
 \score {
   \new Staff <<
-    \new Voice = "ezgi" \relative do' {
+    \new Voice = "ezgi" \relative sol' {
       \clef treble
       \key do \si-bemol-iki
       \numericTimeSignature
       \time 4/4
 
-      \relative sol' {
-
-        % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
-        \override TextScript.padding = #1.2
+      % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
+      \override TextScript.padding = #1.2
   
-        % Tüm parmak numaralarının (Fingering) notaya uzaklığı
-        \override Fingering.direction = #DOWN
-        \override Fingering.padding = #1.2
+      % Tüm parmak numaralarının (Fingering) notaya uzaklığı
+      \override Fingering.direction = #DOWN
+      \override Fingering.padding = #1.2
 
-        la8 [sibb]  do re do [re] re re |
-        do [re] re re do4 sibb \bar ":|.|:"
-        la8 [sibb] do re sibb [do]  la sibb |
-        sol [sol] do sibb <la4> <la> \bar ":|."
-      }
+      la8 [sibb]  do re do [re] re re |
+      do [re] re re do4 sibb \bar ":|.|:"
+      la8 [sibb] do re sibb [do]  la sibb |
+      sol [sol] do sibb <la la mi'>4 <la la mi'> \bar ":|."
     }
 
     \new Lyrics \lyricsto "ezgi" {
-      Bil mem şu fe le ğin ben de ne si var
-      Her git ti ğim yer de gül is ter ben den
+      Süt iç tim _ di lim yan dı A ma nı na ma nın
+      Dö kül dü _ ki lim yan dı kız sa na hay ra nım
     }
   >>
 }
