@@ -120,26 +120,23 @@ turkish-glyphs = #`(
 
 \score {
   \new Staff <<
-    \new Voice = "ezgi" \relative do' {
+    \new Voice = "ezgi" \relative sol' {
       \clef treble
       \key do \si-bemol-iki
       \numericTimeSignature
       \time 4/4
 
-      \relative sol' {
-
-        % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
-        \override TextScript.padding = #1.2
+      % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
+      \override TextScript.padding = #1.2
   
-        % Tüm parmak numaralarının (Fingering) notaya uzaklığı
-        \override Fingering.direction = #DOWN
-        \override Fingering.padding = #1.2
+      % Tüm parmak numaralarının (Fingering) notaya uzaklığı
+      \override Fingering.direction = #DOWN
+      \override Fingering.padding = #1.2
 
-        do8\u [re\n]  mi\u mi\n re4\u mi\u |
-        do4 re8 re sibb4 do \bar ":|.|:"
-        sol'8 [sol] mi mi re4 mi |
-        do re8 re sibb4 do \bar ":|."
-      }
+      do8\u [re\n]  mi\u mi\n re4\u mi\u |
+      do4 re8 re sibb4 do \bar ":|.|:"
+      sol'8 [sol] mi mi re4 mi |
+      do re8 re sibb4 do \bar ":|."
     }
 
     \new Lyrics \lyricsto "ezgi" {
