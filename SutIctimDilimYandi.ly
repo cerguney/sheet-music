@@ -111,10 +111,10 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Bilmem Şu Feleğin Bende Nesi Var"
-  composer = "Anonim"
-  arranger = "Ruhi Su"
-  subtitle = "Kahramanmaraş"
+  title = "Süt İçtim Dilim Yandı"
+  composer = "Nail Aslanpay"
+  arranger = "Muzaffer Sarısözen"
+  subtitle = "Kilis"
   tagline = ##f
 }
 
