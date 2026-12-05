@@ -136,8 +136,8 @@ turkish-glyphs = #`(
       \override Fingering.padding = #1.2
 
       \repeat volta 2 {
-        la'8 la16 sol sol8 sol |
-        la16 sol fa sol fa mi re8 |
+        la'8-3 la16-3 sol-1 sol8 sol |
+        la16-3 sol-1 fa-1 sol-3 fa-2 mi-1 re8-0 |
         re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'>
         re16 do sib la sib8 la16 la |
         <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8
@@ -145,8 +145,8 @@ turkish-glyphs = #`(
       \repeat volta 2 {
         la8 re16 re la'8 la |
         la la la4 |
-        la8. sol16 fa mi re8 |
-        la'8. la16~la la la8
+        la8.-3 sol16-1 fa-2 mi-1 re8-0 |
+        la'8.-3 la16~la la la8
       } 
     }
 
