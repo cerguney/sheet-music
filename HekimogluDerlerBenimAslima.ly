@@ -135,15 +135,14 @@ turkish-glyphs = #`(
       \override Fingering.padding = #1.2
 
       la8\u <do do sol'>16\u-5-4-4 <do do sol'>\n <do do sol'>8\u <do do sol'>\n re16 [do re mi] <do do sol'>8 [<do do sol'>16 <do do sol'>] |
-      mi16\u fa\n sol8\u sol sol16 sol sol la fa la mi fa sol8 \bar ":|.|:"
-      fa fa16 fa fa8 fa16 mi mi mi mi re mi8 re16 do |
-      do mi re mi do8 re16 si <do do sol'>8.\u <do do sol'>16\n~<do do sol'> <do do sol'>\n <do do sol'>8\u \bar ":|.|:"
+      mi16\u-1 fa\n-2 sol8\u-1 sol sol16 sol sol-1 la-3 fa-1 la-3 mi-1 fa-2 sol8-4 \bar ":|.|:"
+      fa-2 fa16 fa fa8 fa16 mi mi mi mi re mi8 re16 do |
+      do mi re mi do8 re16 si-3 <do do sol'>8.\u <do do sol'>16\n~<do do sol'> <do do sol'>\n <do do sol'>8\u \bar ":|.|:"
     }
 
     \new Lyrics \lyricsto "ezgi" {
-      \repeat unfold 49 { \skip 1 } 
-      Gü le _ _ yel değ _ _ di _ _ _
-      Gü neş _ o lur _ sa _ _ _
+      He ki _ moğ lu der _ _ _ ler _ _  be nim _ as lı _ ma _ _ _ _ _ _
+      Ay na _ lı mar tin yap _ tır _ dım da _ ken _ di _ nes li _ me _ _ _ _
     }
   >>
 }
