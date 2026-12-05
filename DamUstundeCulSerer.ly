@@ -124,7 +124,7 @@ turkish-glyphs = #`(
   \new Staff <<
     \new Voice = "ezgi" \relative sol' {
       \clef treble
-      \key do \si-bemol
+      \key do \si-bemol-iki
       \numericTimeSignature
       \time 2/4
 
@@ -136,23 +136,17 @@ turkish-glyphs = #`(
       \override Fingering.padding = #1.2
 
       \repeat volta 2 {
-        la'8-3 la16-3 sol-1 sol8 sol |
-        la16-3 sol-1 fa-1 sol-3 fa-2 mi-1 re8-0 |
-        re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'>
-        re16 do sib la sib8 la16 la |
-        <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8
+        la8-0 do16 re re8 re |
+        re re16 re <la la mi'>8 <la la mi'>16 <la la mi'> |
+        do16 re re do mi8 re16 re |
+        re16 do re sibb re8 <do do sol'>16 <do do sol'> |
+        do sibb do la do8 sibb16 sibb|
+        re re16 re <la la mi'>8 <la la mi'>16 <la la mi'>
       }
-      \repeat volta 2 {
-        la8 re16 re la'8 la |
-        la la la4 |
-        la8.-3 sol16-1 fa-2 mi-1 re8-0 |
-        la'8.-3 la16~la la la8
-      } 
     }
 
     \new Lyrics \lyricsto "ezgi" {
       \repeat unfold 30 { \skip 1 }
-      Ka ra _ hi sar ka le si yı _ kı lır _ ge lir
     }
   >>
 }
