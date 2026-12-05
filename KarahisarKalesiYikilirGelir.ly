@@ -137,13 +137,13 @@ turkish-glyphs = #`(
 
       la'8 la16 sol sol8 sol |
       la16 sol fa sol fa mi re8 |
-      re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'> |
-       \bar ":|.|:"
-      |
-      |
-      |
-      |
-       \bar ":|.|:"
+      re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'>
+      re16 do sib la sib8 la16 la |
+      <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8 \bar ":|.|:"
+      la8 re16 re la'8 la |
+      la la la4 |
+      la8. sol16 fa mi re8 |
+      la'8. la16~la la la8 \bar ":|.|:"
     }
 
     \new Lyrics \lyricsto "ezgi" {
