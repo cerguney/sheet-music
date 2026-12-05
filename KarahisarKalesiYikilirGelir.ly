@@ -113,19 +113,20 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Hekimoğlu Derler Benim Aslıma"
-  composer = "Kadir İnanır"
-  arranger = "Ümit Tokcan"
-  subtitle = "Fatsa"
+  title = "Karahisar Kalesi Yıkılır Gelir"
+  composer = "Hidayet Çalbudak"
+  arranger = "Ahmet Yamacı"
+  subtitle = "Afyonkarahisar"
   tagline = ##f
 }
 
 \score {
   \new Staff <<
     \new Voice = "ezgi" \relative sol' {
-      \clef treble
+      \clef \treble
+      \key do \si-bemol
       \numericTimeSignature
-      \time 4/4
+      \time 2/4
 
       % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
       \override TextScript.padding = #1.2
@@ -134,10 +135,15 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      la8\u <do do sol'>16\u-5-4-4 <do do sol'>\n <do do sol'>8\u <do do sol'>\n re16 [do re mi] <do do sol'>8 [<do do sol'>16 <do do sol'>] |
-      mi16\u-1 fa\n-2 sol8\u-1 sol sol16 sol sol-1 la-3 fa-1 la-3 mi-1 fa-2 sol8-4 \bar ":|.|:"
-      fa-2 fa16 fa fa8 fa16 mi mi mi mi re mi8 re16 do |
-      do mi re mi do8 re16 si-3 <do do sol'>8.\u <do do sol'>16\n~<do do sol'> <do do sol'>\n <do do sol'>8\u \bar ":|.|:"
+      la'8 la16 sol sol8 sol |
+      la16 sol fa sol fa mi re8 |
+      re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'> |
+       \bar ":|.|:"
+      |
+      |
+      |
+      |
+       \bar ":|.|:"
     }
 
     \new Lyrics \lyricsto "ezgi" {
