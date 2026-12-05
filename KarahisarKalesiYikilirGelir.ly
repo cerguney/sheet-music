@@ -123,7 +123,7 @@ turkish-glyphs = #`(
 \score {
   \new Staff <<
     \new Voice = "ezgi" \relative sol' {
-      \clef \treble
+      \clef treble
       \key do \si-bemol
       \numericTimeSignature
       \time 2/4
@@ -135,20 +135,24 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      la'8 la16 sol sol8 sol |
-      la16 sol fa sol fa mi re8 |
-      re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'>
-      re16 do sib la sib8 la16 la |
-      <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8 \bar ":|.|:"
-      la8 re16 re la'8 la |
-      la la la4 |
-      la8. sol16 fa mi re8 |
-      la'8. la16~la la la8 \bar ":|.|:"
+      \repeat volta 2 {
+        la'8 la16 sol sol8 sol |
+        la16 sol fa sol fa mi re8 |
+        re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'>
+        re16 do sib la sib8 la16 la |
+        <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8
+      }
+      \repeat volta 2 {
+        la8 re16 re la'8 la |
+        la la la4 |
+        la8. sol16 fa mi re8 |
+        la'8. la16~la la la8
+      } 
     }
 
     \new Lyrics \lyricsto "ezgi" {
-      He ki _ moğ lu der _ _ _ ler _ _  be nim _ as lı _ ma _ _ _ _ _ _
-      Ay na _ lı mar tin yap _ tır _ dım da _ ken _ di _ nes li _ me _ _ _ _
+      \repeat unfold 30 { \skip 1 }
+      Ka ra _ hi sar ka le si yı _ kı lır _ ge lir
     }
   >>
 }
