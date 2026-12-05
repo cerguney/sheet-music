@@ -18,7 +18,7 @@ turkish-pitch-names = #`(
   (sol . ,(ly:make-pitch -1 4 NATURAL))
   (la  . ,(ly:make-pitch -1 5 NATURAL))
   (si  . ,(ly:make-pitch -1 6 NATURAL))
-  
+
   (fadd . ,(ly:make-pitch -1 3 BAKIYE))
   (fad  . ,(ly:make-pitch -1 3 KUCUK))
 
@@ -113,10 +113,10 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Güle Yel Değdi"
-  composer = "Hasret Gültekin"
-  arranger = ""
-  subtitle = "Sivas"
+  title = "Hekimoğlu Derler Benim Aslıma"
+  composer = "Kadir İnanır"
+  arranger = "Ümit Tokcan"
+  subtitle = "Fatsa"
   tagline = ##f
 }
 
@@ -124,7 +124,6 @@ turkish-glyphs = #`(
   \new Staff <<
     \new Voice = "ezgi" \relative sol' {
       \clef treble
-      \key do \si-bemol
       \numericTimeSignature
       \time 4/4
 
@@ -135,12 +134,9 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      mi'8\u mi16\u re\n re8 re16 do re8 re16 do do sib sib la |
-      la8-0 mi'16 re re8 fa16 mi mi4 la,16 sib do re |
-      mi8 mi16 re re8 re16 do re8 re16 do do sib sib la |
-      la sib do sib sib re do sib <la la mi'>8.\u-0-1-1 <la la mi'>16\n~<la la mi'> <la la mi'>\n <la la mi'>8\u \bar ":|.|:"
-      la16 sib do sib sib re do sib <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8 |
-      re8 re16 do do8 mi16 re <la la re>8.-0-1-0 <la la re>16~<la la re> <la la re> <la la re>8 \bar ":|.|:"
+      la8\u <do do sol'>16\u-5-4-4 <do do sol'>\n <do do sol'>8\u <do do sol'>\n re16 [do re mi] <do do sol'>8 [<do do sol'>16 <do do sol'>] |
+      mi16\u fa\n sol8\u sol sol16 sol sol la fa la mi fa sol \bar "|.|:"
+      fa fa16 fa fa8 fa16 fa16 mi mi mi mi re fa8 re16 do do mi re mi do8 re16 si <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8 \bar ":|.|:"
     }
 
     \new Lyrics \lyricsto "ezgi" {
