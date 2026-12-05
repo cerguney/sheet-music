@@ -113,10 +113,10 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Karahisar Kalesi Yıkılır Gelir"
-  composer = "Hidayet Çalbudak"
-  arranger = "Ahmet Yamacı"
-  subtitle = "Afyonkarahisar"
+  title = "Dam Üstünde Çul Serer"
+  composer = "Aşık Ali Kızıltuğ"
+  arranger = "Yücel Paşmakçı"
+  subtitle = "Divriği"
   tagline = ##f
 }
 
