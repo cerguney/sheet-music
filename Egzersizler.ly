@@ -131,7 +131,7 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      mi'\u-1 fa\n-2 fad\u-3 sol\n-4 \bar "|.|"
+      mi'\u-1 fa\n-2 fad\u-3 sol\n-4 \bar ":|."
     }
 }
 
@@ -143,7 +143,7 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      re'-0 sol-4 fad-3 sol-4 fa-2 sol-4 mi-1 sol-4 \bar "|.|"
+      re'-0 sol-4 fad-3 sol-4 fa-2 sol-4 mi-1 sol-4 \bar ":|."
     }
 }
 
@@ -154,7 +154,7 @@ turkish-glyphs = #`(
     \override Fingering.direction = #DOWN
     \override Fingering.padding = #1.2
 
-    la-1 sibb-2 do-5 re-0 mi-1 fa-2 sol-4 fa-2 mi-1 re-0 do-5 sibb-2 \bar "|.|"
+    la-1 sibb-2 do-5 re-0 mi-1 fa-2 sol-4 fa-2 mi-1 re-0 do-5 sibb-2 \bar ":|."
   }
 }
 
@@ -169,6 +169,6 @@ turkish-glyphs = #`(
     fad'-3 sol-4 mi-1 fa-2 |
     si,-2 do-4 la-1 sibb-2 | 
     rebb-4 re-2 dod-1 do-2 |
-    si-2 do-4 la-1 sibb-2 \bar "|:.|"
+    si-2 do-4 la-1 sibb-2 \bar ":|."
   }
 }
