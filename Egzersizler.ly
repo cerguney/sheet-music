@@ -118,7 +118,6 @@ turkish-glyphs = #`(
 
 \score {
     \relative sol' {
-      \clef treble
       \numericTimeSignature
       \time 4/4
 
@@ -129,19 +128,33 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      mi'4\u-1 fa\n-2 fad\u-3 sol\n-4 \bar "|.|"
+      mi'\u-1 fa\n-2 fad\u-3 sol\n-4 \bar "|.|"
     }
 }
 
 \score {
     \relative sol' {
-      \clef treble
-      \numericTimeSignature
-      \time 4/4
+      \time 8/4
 
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      re'4 sol fad sol fa sol mi sol \bar "|.|"
+      re'-0 sol-4 fad-3 sol-4 fa-2 sol-4 mi-1 sol-4 \bar "|.|"
     }
+}
+
+\score  {
+  \relative sol' {
+    \time 12/4
+
+    la-1 sibb-2 do-5 re-0 mi-1 fa-2 sol-4 fa-2 mi-1 re-0 do-5 sibb-2 \bar "|.|"
+  }
+}
+
+\score  {
+  \relative sol' {
+    \time 16/4
+
+    fad' sol mi fa si do la sibb2 sibb 
+  }
 }
