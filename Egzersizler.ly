@@ -112,6 +112,7 @@ turkish-glyphs = #`(
 
 \header {
   title = "Egzersizler"
+  subtitle = "Sol  La  SiDo  Re  MiFa  Sol"
   tagline = ##f
 }
 
