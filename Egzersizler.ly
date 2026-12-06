@@ -176,11 +176,11 @@ turkish-glyphs = #`(
 \score {
   \relative sol' {
     \numericTimeSignature
-    \time 4/4
+    \time 8/4
 
     \override Fingering.direction = #DOWN
     \override Fingering.padding = #1.2
 
-    mi-1 fa-2 la-1 sibb-2 \bar ":|."
+    mi'-1 fa-2 mi-1 sol-4 fa-2 sol-4 mi-1 sol-4 \bar ":|."
   }
 }
