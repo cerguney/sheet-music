@@ -128,7 +128,6 @@ turkish-glyphs = #`(
       % Tüm parmak numaralarının (Fingering) notaya uzaklığı
       \override Fingering.direction = #DOWN
 
-
       mi'4\u-1 fa\n-2 fad\u-3 sol\n-4 \bar "|.|"
     }
   >>
