@@ -24,6 +24,9 @@ turkish-pitch-names = #`(
 
   (sibb . ,(ly:make-pitch -1 6 (- BAKIYE)))
   (sib  . ,(ly:make-pitch -1 6 (- KUCUK)))
+
+  (rebb . ,(ly:make-pitch -1 1 (- BAKIYE)))
+  (dod  . ,(ly:make-pitch -1 0 KUCUK))
 )
 
 #(set! language-pitch-names
@@ -147,6 +150,9 @@ turkish-glyphs = #`(
   \relative sol' {
     \time 12/4
 
+    \override Fingering.direction = #DOWN
+    \override Fingering.padding = #1.2
+
     la-1 sibb-2 do-5 re-0 mi-1 fa-2 sol-4 fa-2 mi-1 re-0 do-5 sibb-2 \bar "|.|"
   }
 }
@@ -155,6 +161,11 @@ turkish-glyphs = #`(
   \relative sol' {
     \time 16/4
 
-    fad' sol mi fa si do la sibb2 sibb 
+    \override Fingering.direction = #DOWN
+    \override Fingering.padding = #1.2
+
+    fad'-3 sol-4 mi-1 fa-2
+    si,-2 do-4 la-1 sibb-2
+    rebb-4 re-2 dod-1 do-2
   }
 }
