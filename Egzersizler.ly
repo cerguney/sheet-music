@@ -172,3 +172,15 @@ turkish-glyphs = #`(
     si-2 do-4 la-1 sibb-2 \bar ":|."
   }
 }
+
+\score {
+  \relative sol' {
+    \numericTimeSignature
+    \time 4/4
+
+    \override Fingering.direction = #DOWN
+    \override Fingering.padding = #1.2
+
+    mi-1 fa-2 la-1 sibb-2 \bar ":|."
+  }
+}
