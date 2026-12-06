@@ -122,6 +122,9 @@ turkish-glyphs = #`(
       \numericTimeSignature
       \time 4/4
 
+      % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
+
+
       mi'4\u-1 fa\n-2 fad\u-3 sol\n-4 \bar "|.|"
     }
   >>
