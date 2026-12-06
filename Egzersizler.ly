@@ -111,10 +111,7 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Maçka Yolları Taşlı"
-  composer = "Bahattin Çamurali"
-  arranger = "Yücel Paşmakçı"
-  subtitle = "Sürmene"
+  title = "Egzersizler"
   tagline = ##f
 }
 
