@@ -117,32 +117,12 @@ turkish-glyphs = #`(
 
 \score {
   \new Staff <<
-    \new Voice = "ezgi" \relative sol' {
+    \relative sol' {
       \clef treble
-      \key do \si-bemol-iki
       \numericTimeSignature
-      \time 2/4
+      \time 4/4
 
-      % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
-      \override TextScript.padding = #1.2
-  
-      % Tüm parmak numaralarının (Fingering) notaya uzaklığı
-      \override Fingering.direction = #DOWN
-      \override Fingering.padding = #1.2
-
-      do8-5\u sibb-2\n do-5 sibb-2 |
-      la-1 sol-0 re'4-0\u |
-      do8-5 sibb-2 do-5 sibb-2 |
-      <la la mi'>\u <la la mi'>\n <la la mi'>4\u \bar ":|.|:"
-      do8-5 re-0 re-0 re-0 |
-      re-0 re-0 do-5 sibb-2 |
-      do-5 sibb-2 do-5 sibb-2
-      <la la mi'> <la la mi'> <la la mi'>4 \bar ":|."
-    }
-
-    \new Lyrics \lyricsto "ezgi" {
-      Maç ka yol la rı taş lı Ge li yor ka lem kaş lı
-      Ne ol du yav rum sa na _ Böy le göz le rin yaş lı
+      mi'4\u-1 fa\n-2 fad\u-3 sol\n-4 \bar "|.|"
     }
   >>
 }
