@@ -116,7 +116,6 @@ turkish-glyphs = #`(
 }
 
 \score {
-  \new Staff <<
     \relative sol' {
       \clef treble
       \numericTimeSignature
@@ -131,11 +130,9 @@ turkish-glyphs = #`(
 
       mi'4\u-1 fa\n-2 fad\u-3 sol\n-4 \bar "|.|"
     }
-  >>
 }
 
 \score {
-  \new Staff <<
     \relative sol' {
       \clef treble
       \numericTimeSignature
@@ -146,5 +143,4 @@ turkish-glyphs = #`(
 
       re'4 sol fad sol fa sol mi sol \bar "|.|"
     }
-  >>
 }
