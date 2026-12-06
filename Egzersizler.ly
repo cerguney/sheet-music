@@ -125,6 +125,8 @@ turkish-glyphs = #`(
       % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
       \override TextScript.padding = #1.2
 
+      % Tüm parmak numaralarının (Fingering) notaya uzaklığı
+
 
       mi'4\u-1 fa\n-2 fad\u-3 sol\n-4 \bar "|.|"
     }
