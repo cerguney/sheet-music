@@ -123,6 +123,7 @@ turkish-glyphs = #`(
       \time 4/4
 
       % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
+      \override TextScript.padding = #1.2
 
 
       mi'4\u-1 fa\n-2 fad\u-3 sol\n-4 \bar "|.|"
