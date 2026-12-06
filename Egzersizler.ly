@@ -132,3 +132,18 @@ turkish-glyphs = #`(
     }
   >>
 }
+
+\score {
+  \new Staff <<
+    \relative sol' {
+      \clef treble
+      \numericTimeSignature
+      \time 4/4
+
+      \override Fingering.direction = #DOWN
+
+
+      re'4 sol fad sol fa sol mi sol \bar "|.|"
+    }
+  >>
+}
