@@ -134,7 +134,7 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      la8\u <do do sol'>16\u-5-4-4 <do do sol'>\n <do do sol'>8\u <do do sol'>\n re16 [do re mi] <do do sol'>8 [<do do sol'>16 <do do sol'>] |
+      la8\u-0 <do do sol'>16\u-5-4-4 <do do sol'>\n <do do sol'>8\u <do do sol'>\n re16 [do re mi] <do do sol'>8 [<do do sol'>16 <do do sol'>] |
       mi16\u-1 fa\n-2 sol8\u-1 sol sol16 sol sol-1 la-3 fa-1 la-3 mi-1 fa-2 sol8-4 \bar ":|.|:"
       fa-2 fa16 fa fa8 fa16 mi mi mi mi re mi8 re16 do |
       do mi re mi do8 re16 si-3 <do do sol'>8.\u <do do sol'>16\n~<do do sol'> <do do sol'>\n <do do sol'>8\u \bar ":|.|:"
