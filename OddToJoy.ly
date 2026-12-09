@@ -114,74 +114,39 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Egzersizler"
+  title = "Odd to Joy"
   subtitle = "Sol  La  SiDo  Re  MiFa  Sol"
+  subsubtitle = "Alt Tel: La/Re, Orta Tel:Sol, Üst Tel: Mi/La"
   tagline = ##f
 }
 
 \score {
-    \relative sol' {
-      \numericTimeSignature
-      \time 4/4
-
-      % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
-      \override TextScript.padding = #1.2
-
-      % Tüm parmak numaralarının (Fingering) notaya uzaklığı
-      \override Fingering.direction = #DOWN
-      \override Fingering.padding = #1.2
-
-      mi'\u-1 fa\n-2 fad\u-3 sol\n-4 \bar ":|."
-    }
-}
-
-\score {
-    \relative sol' {
-      \numericTimeSignature
-      \time 8/4
-
-      \override Fingering.direction = #DOWN
-      \override Fingering.padding = #1.2
-
-      re'-0 sol-4 fad-3 sol-4 fa-2 sol-4 mi-1 sol-4 \bar ":|."
-    }
-}
-
-\score  {
-  \relative sol' {
-    \time 12/4
-    \key do \si-bemol-iki
-
-    \override Fingering.direction = #DOWN
-    \override Fingering.padding = #1.2
-
-    la-1 sibb-2 do-5 re-0 mi-1 fa-2 sol-4 fa-2 mi-1 re-0 do-5 sibb-2 \bar ":|."
-  }
-}
-
-\score  {
-  \relative sol' {
-   \numericTimeSignature
+  \new Staff {
+    \clef treble
+    \key do \major
     \time 4/4
 
-    \override Fingering.direction = #DOWN
-    \override Fingering.padding = #1.2
-
-    fad'-3 sol-4 mi-1 fa-2 |
-    si,-2 do-4 la-1 sibb-2 | 
-    rebb-4 re-2 dod-1 do-2 |
-    si-2 do-4 la-1 sibb-2 \bar ":|."
+    mi'4 mi' fa' sol' |
+    sol'4 fa' mi' re' |
+    do'4 do' re' mi' |
+    mi'4. re'8 re'2 \bar ":|."
   }
+  \layout { }
+  \midi { }
 }
 
-\score {
+\score  {
   \relative sol' {
+    \time 4/4
     \numericTimeSignature
-    \time 8/4
+    \key do \si-bemol
 
     \override Fingering.direction = #DOWN
     \override Fingering.padding = #1.2
 
-    mi'-1 fa-2 mi-1 sol-4 fa-2 sol-4 mi-1 sol-4 \bar ":|."
+    sib4 sib do re |
+    re4 do sib la |
+    sol sol la sib |
+    sib4. la8 la2 \bar ":|."
   }
 }
