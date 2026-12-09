@@ -120,9 +120,9 @@ turkish-glyphs = #`(
 
 \header {
   title = "Dam Üstünde Çul Serer"
-  composer = "Aşık Ali Kızıltuğ"
-  arranger = "Yücel Paşmakçı"
-  subtitle = "Divriği"
+  composer = "Muzaffer Sarısözen"
+  arranger = "Muzaffer Sarısözen"
+  subtitle = "Şarkışla"
   tagline = ##f
 }
 
