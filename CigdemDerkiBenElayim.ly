@@ -119,7 +119,7 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Dam Üstünde Çul Serer"
+  title = "Çiğdem Derki Ben Elayım"
   composer = "Muzaffer Sarısözen"
   arranger = "Muzaffer Sarısözen"
   subtitle = "Şarkışla"
@@ -130,7 +130,7 @@ turkish-glyphs = #`(
   \new Staff <<
     \new Voice = "ezgi" \relative sol' {
       \clef treble
-      \key do \fa-fiyez
+      \key do \fa-diyez
       \numericTimeSignature
       \time 2/4
 
