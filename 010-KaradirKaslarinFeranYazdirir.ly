@@ -126,10 +126,10 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Çiğdem Derki Ben Elayım"
-  composer = "Muzaffer Sarısözen"
-  arranger = "Muzaffer Sarısözen"
-  subtitle = "Şarkışla"
+  title = "10 - Karadır Kaşların Ferman Yazdırır"
+  composer = "İsmet Yeşilgül"
+  arranger = "Ahmet Yamacı"
+  subtitle = "Zonguldak"
   tagline = ##f
 }
 
@@ -150,18 +150,25 @@ turkish-glyphs = #`(
 
       \repeat volta 2 {
         la8 do16 re mi la, mi'8 |
-        mi16 re re do re do do8 |
-        re16 do do sibb re sibb do8 |
-        do16 sibb8 la16 do16 sibb sibb8 |
-        sibb16 la8 sol16 sibb la la8 |
-        \lak 8. \lak 16~\lak 16 \lak 16 \lak 8
+        re16 mi re8 mi mi16 mi |
+        re8 re16 mi do8 do16 re |
+        sibb16 do sibb do re do re8 |
+        la8 sibb16 do do sibb sibb la |
+        la8 la16 sol do8 re16 sibb |
+        sibb8 do16 sibb16 sibb la la8 |
+        \alternative {
+          { \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 }
+          { \lak 8. \lak 16 la16 re mi fadd }
+        }
       } \break
       \repeat volta 2 {
-        la8 fadd'16 sol sol fadd sol8 |
-        sol16 fadd8 mi16 sol fadd fadd8 |
-        sol16 mi8 re16 fa16 mi mi8 |
-        mi16 re8 do16 mi16 re re8 |
-        \rek 8. \rek 16~\rek 16 \rek 16 \rek 8
+        sol8 fadd16 sol sol fadd sol8 |
+        fadd16 sol fadd sol la8 la16 la |
+        sol8 sol16 la fadd8 fadd16 sol |
+        mi16 fadd mi fadd sol fadd sol 8 |
+        la'8 fadd16 fadd sol fadd8 re16 |
+        re8 re16 re mi mi fadd mi |
+        sol fadd sol mi mi8 re16 re
       }
     }
 
