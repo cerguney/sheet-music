@@ -34,7 +34,7 @@ turkish-pitch-names = #`(
 lak = #(define-music-function (sure) (ly:duration?)
   #{ \fixed do' { <la la mi'> $sure } #})
 dok = #(define-music-function (sure) (ly:duration?)
-  #{ \fixed do' { <do do sol'> $sure } #})
+  #{ \fixed do' { <do' do' sol'> $sure } #})
 rek = #(define-music-function (sure) (ly:duration?)
   #{ \fixed do' { <la la re'> $sure } #})
 
