@@ -32,12 +32,11 @@ turkish-pitch-names = #`(
 \language "turkish"
 
 lak = #(define-music-function (sure) (ly:duration?)
-  #{ <la la mi'> $sure #})
+  #{ \fixed do' { <la la mi'> $sure } #})
 dok = #(define-music-function (sure) (ly:duration?)
-  #{ <do do sol'> $sure #})
+  #{ \fixed do' { <do do sol'> $sure } #})
 rek = #(define-music-function (sure) (ly:duration?)
-  #{ <la la re> $sure #})
-
+  #{ \fixed do' { <la la re'> $sure } #})
 
 fa-diyez = #`(
   (0 . ,NATURAL) (1 . ,NATURAL) (2 . ,NATURAL) (3 . ,KUCUK)
@@ -166,9 +165,13 @@ turkish-glyphs = #`(
         fadd16 sol fadd sol la8 la16 la |
         sol8 sol16 la fadd8 fadd16 sol |
         mi16 fadd mi fadd sol fadd sol 8 |
-        la'8 fadd16 fadd sol fadd8 re16 |
+        la,8 fadd'16 fadd sol fadd8 re16 |
         re8 re16 re mi mi fadd mi |
-        sol fadd sol mi mi8 re16 re
+        sol fadd sol mi mi8 re16 re |
+        \alternative {
+          { \rek 8. \rek 16 la16 re mi fadd }
+          { \rek 8. \rek 16~\rek 16 \rek 16 \rek 8 }  
+        } \bar "|.|"
       }
     }
 
