@@ -167,7 +167,7 @@ turkish-glyphs = #`(
 
 \score {
     \relative sol' {
-      \numericTimeSignature
+      
       \time 4/4
 
       % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
