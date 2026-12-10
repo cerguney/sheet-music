@@ -143,6 +143,7 @@ turkish-glyphs = #`(
     %autoBeaming = ##f
     keyAlterationOrder = #`((6 . ,(- BAKIYE)) (3 . ,BAKIYE) (6 . ,(- KUCUK)) (3 . ,KUCUK))
   }
+  
   \context {
     \Score
     \override Accidental.stencil = #trt-accidental-stencil
