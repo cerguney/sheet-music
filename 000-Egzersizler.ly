@@ -196,7 +196,6 @@ turkish-glyphs = #`(
 \score  {
   \relative sol' {
     \time 12/4
-    \key do \si-bemol-iki
 
     \override Fingering.direction = #DOWN
     \override Fingering.padding = #1.2
