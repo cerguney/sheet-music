@@ -192,7 +192,7 @@ turkish-glyphs = #`(
         re16 do re sibb re8 \dok 16 \dok 16 |
         do16 sibb do la do8 sibb16 sibb |
         sibb la la8 \lak 8 \lak 16 \lak 16
-      }
+      } \break
       la-0 do16 re mi16\u mi8\n la,16-0\u |
       mi'8 mi16 mi fa16 mi8 re16 |
       re8 mi16 mi fa16 mi8 re16 |
