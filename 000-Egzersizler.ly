@@ -138,6 +138,13 @@ turkish-glyphs = #`(
                   (reverse alist))))
            (stack-stencils X RIGHT 0.25 stencils)))))
 
+\paper {
+  %top-margin = 3\cm
+  markup-system-spacing.basic-distance = #30
+  property-defaults.alteration-glyph-name-alist = \turkish-glyphs
+  system-system-spacing.basic-distance = #15
+}
+
 \layout {
   indent = 0
   \context {
