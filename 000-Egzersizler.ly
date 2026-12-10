@@ -138,7 +138,6 @@ turkish-glyphs = #`(
                   (reverse alist))))
            (stack-stencils X RIGHT 0.25 stencils)))))
 
-
 \layout {
   indent = 0
   \context {
