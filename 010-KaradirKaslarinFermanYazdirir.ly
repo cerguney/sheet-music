@@ -63,8 +63,6 @@ si-bemol-iki-fa-diyez-iki = #`(
   (4 . ,NATURAL) (5 . ,NATURAL) (6 . ,(- BAKIYE))
 )
 
-
-
 turkish-glyphs = #`(  
   (5/9  . "accidentals.sharp")
   (4/9  . "accidentals.sharp")  
@@ -72,13 +70,6 @@ turkish-glyphs = #`(
   (-4/9 . "accidentals.flat")
   (-5/9 . "accidentals.flat")  
 )
-
-\paper {
-  %top-margin = 3\cm
-  markup-system-spacing.basic-distance = #30
-  property-defaults.alteration-glyph-name-alist = \turkish-glyphs
-  system-system-spacing.basic-distance = #15
-}
 
 #(define (trt-accidental-stencil grob)
    (let ((alt (ly:grob-property grob 'alteration)))
@@ -143,6 +134,13 @@ turkish-glyphs = #`(
                       (ly:stencil-translate-axis base-stil pos Y)))
                   (reverse alist))))
            (stack-stencils X RIGHT 0.25 stencils)))))
+
+\paper {
+  %top-margin = 3\cm
+  markup-system-spacing.basic-distance = #30
+  property-defaults.alteration-glyph-name-alist = \turkish-glyphs
+  system-system-spacing.basic-distance = #15
+}
 
 \layout {
   indent = 0
