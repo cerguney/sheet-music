@@ -175,7 +175,7 @@ turkish-glyphs = #`(
   \new Staff <<
     \new Voice = "ezgi" \relative sol' {
       \clef treble
-      \key do \si-bemol-iki
+      \key do \si-bemol-iki-fa-diyez-iki
       \numericTimeSignature
       \time 4/4
 
@@ -187,11 +187,15 @@ turkish-glyphs = #`(
       \override Fingering.padding = #1.2
 
       \repeat volta 2 {
-        la8 do16 re mi8 re16 sibb do8 re16 mi mi re do8 |
-        la8 sibb16 do do8 sibb16 do sol8 do16 re re do sibb8 |
+        la8 do16 re re8 re16 sibb do8 re16 mi mi re do8 |
+        la8 sibb16 do do8 sibb16 do sibb8 do16 re re do sibb8 |
         la8 la16 sibb sibb8 do16 la la8 sibb16 do do sibb la8 |
         la8 la16 sibb la sibb sol8 sibb16 \lak 8 \lak 16~\lak 16 \lak 16 \lak 8 |
-        la16 sol' sol fadd fadd mi fadd sol \lak 8 \lak 8~\lak 16 \lak 16 \lak 8
+        la16 sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
+        la16, sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8
+      } \break
+      \repeat volta 2 {
+        la16, sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
       }
     }
 
