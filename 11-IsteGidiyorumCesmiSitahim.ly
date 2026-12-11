@@ -165,9 +165,9 @@ turkish-glyphs = #`(
 
 \header {
   title = "11 - İşte Gidiyorum Çeşm-i Siyahım"
-  composer = "İsmet Yeşilgül"
-  arranger = "Ahmet Yamacı"
-  subtitle = "Zonguldak"
+  composer = "Aşık Mahsuni Şerif"
+  arranger = "Ahmet Günday"
+  subtitle = "Kahramanmaraş"
   tagline = ##f
 }
 
