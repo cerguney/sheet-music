@@ -177,7 +177,7 @@ turkish-glyphs = #`(
       \clef treble
       \key do \si-bemol-iki-fa-diyez-iki
       \numericTimeSignature
-      \time 2/4
+      \time 4/4
 
       % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
       \override TextScript.padding = #1.2
@@ -187,30 +187,11 @@ turkish-glyphs = #`(
       \override Fingering.padding = #1.2
 
       \repeat volta 2 {
-        la8 do16 re mi la, mi'8 |
-        re16 mi re8 mi mi16 mi |
-        re8 re16 mi do8 do16 re |
-        sibb16 do sibb do re do re8 |
-        la8 sibb16 do do sibb sibb la |
-        la8 la16 sol do8 re16 sibb |
-        sibb8 do16 sibb16 sibb la la8 |
-        \alternative {
-          { \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 }
-          { \lak 8. \lak 16 la16 re mi fadd }
-        }
-      } \break
-      \repeat volta 2 {
-        sol8 fadd16 sol sol fadd sol8 |
-        fadd16 sol fadd sol la8 la16 la |
-        sol8 sol16 la fadd8 fadd16 sol |
-        mi16 fadd mi fadd sol fadd sol 8 |
-        la,8 fadd'16 fadd sol fadd8 re16 |
-        re8 re16 re mi mi fadd mi |
-        sol fadd sol mi mi8 re16 re |
-        \alternative {
-          { \rek 8. \rek 16 la16 re mi fadd }
-          { \rek 8. \rek 16~\rek 16 \rek 16 \rek 8 }  
-        } \bar "|.|"
+        la8 do16 re mi8 re16 sibb do8 re16 mi mi re do8 |
+        la8 sibb16 do do8 sibb16 do sol8 do16 re re do sibb8 |
+        la8 la16 sibb sibb8 do16 la la8 sibb16 do do sibb la8 |
+        la8 la16 sibb la sibb sol8 sibb16 \lak 8 \lak 16~\lak 16 \lak 16 \lak 8 |
+        la16 sol sol fadd fadd mi fadd sol \lak 8 \lak 8~\lak 16 \lak 16 \lak 8
       }
     }
 
