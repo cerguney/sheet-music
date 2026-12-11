@@ -144,6 +144,7 @@ turkish-glyphs = #`(
 
 \layout {
   indent = 0
+  ragged-last = ##t
   \context {
     \Staff
     extraNatural = ##f
@@ -187,24 +188,26 @@ turkish-glyphs = #`(
       \override Fingering.padding = #1.2
 
       \repeat volta 2 {
-        la8 do16 re re8 re16 sibb do8 re16 mi mi re do8 |
-        la8 sibb16 do do8 sibb16 do sibb8 do16 re re do sibb8 |
-        la8 la16 sibb sibb8 do16 la la8 sibb16 do do sibb la8 |
-        la8 la16 sibb la sibb sol8 sibb16 \lak 8 \lak 16~\lak 16 \lak 16 \lak 8 |
-        la16 sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
-        la16, sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8
+        la8-0 do16 re re8 re16 sibb do8 re16 mi mi re do8 |
+        la8-0 sibb16 do do8 sibb16 do sibb8 do16 re re do sibb8 |
+        la8-0 la16-1 sibb sibb8 do16 la la8 sibb16 do do sibb la8 |
+        la8-0 la16-1 sibb la sibb sol8 sibb16 \lak 8 \lak 16~\lak 16 \lak 16 \lak 8 |
+        la16-0 sol'-4 sol-2 fadd-1 fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
+        la,16-0 sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
       } \break
       \repeat volta 2 {
-        la8, sibb16 do do sibb sibb la la8 sibb16 do do8 sibb16 la |
-        la8 la16 sibb la sibb sol8 sibb16 \lak 8 \lak 16~\lak 16 \lak 16 \lak 8 |
-        la16 sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
-        la16, sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
-        la8, do16 re mi8 mi16 re re8 mi16 fa fa8 mi16 re
+        la,8-0 sibb16 do do sibb sibb la la8 sibb16 do do8 sibb16 la |
+        la8-0 la16 sibb la sibb sol8 sibb16 \lak 8 \lak 16~\lak 16 \lak 16 \lak 8 |
+        la16-0 sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
+        la,16-0 sol'-4 sol-2 fadd-1 fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
+        la,8-0 do16 re mi8 mi16 re re8 mi16 fa fa8 mi16 re
       }
     }
 
     \new Lyrics \lyricsto "ezgi" {
-      \repeat unfold 30 { \skip 1 }
+      \repeat unfold 71 { \skip 1 }
+      İş te _ gi _ di _ yo rum _ _ _ _ çeş mi _ si _ ya hım _ _ _ _
+      
     }
   >>
 }
