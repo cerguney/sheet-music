@@ -195,7 +195,11 @@ turkish-glyphs = #`(
         la16, sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8
       } \break
       \repeat volta 2 {
+        la8, sibb16 do do sibb sibb la la8 sibb16 do do8 sibb16 la |
+        la8 la16 sibb la sibb sol8 sibb16 \lak 8 \lak 16~\lak 16 \lak 16 \lak 8 |
+        la16 sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
         la16, sol' sol fadd fadd mi fadd sol \lak 8. \lak 16~\lak 16 \lak 16 \lak 8 |
+        la8, do16 re mi8 mi16 re re8 mi16 fa fa8 mi16 re
       }
     }
 
