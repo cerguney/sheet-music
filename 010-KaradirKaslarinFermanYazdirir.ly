@@ -175,7 +175,7 @@ turkish-glyphs = #`(
   \new Staff <<
     \new Voice = "ezgi" \relative sol' {
       \clef treble
-      \key do \si-bemol-iki-fa-diyez-iki
+      \key do \si-bemol-iki
       \numericTimeSignature
       \time 2/4
 
