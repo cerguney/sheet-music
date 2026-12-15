@@ -190,7 +190,7 @@ turkish-glyphs = #`(
         la'8-3 la16-3 sol-1 sol8 sol |
         la16-3 sol-1 fa-1 sol-3 fa-2 mi-1 re8-0 |
         re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'>
-        re16 do sib la sib8 la16 la |
+        re16 do sib la sib la16 la8 |
         <la la mi'>8. <la la mi'>16~<la la mi'> <la la mi'> <la la mi'>8
       } \break
       \repeat volta 2 {
