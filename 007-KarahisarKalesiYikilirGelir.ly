@@ -203,7 +203,7 @@ muzik = <<
 \score {
   \unfoldRepeats {
     \new Staff \with {
-      midiInstrument = "acoustic guitar (steel)"
+      midiInstrument = "banjo"
     } \muzik
   }
   \midi { }
