@@ -160,7 +160,6 @@ turkish-glyphs = #`(
   tagline = ##f
 }
 
-% Sadece saf notalar (Voice veya Lyrics olmadan)
 ezgiNotalar = \relative sol' {
   \clef treble
   \key do \si-bemol
