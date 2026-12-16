@@ -153,10 +153,10 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "7 - Karahisar Kalesi Yıkılır Gelir"
-  composer = "Hidayet Çalbudak"
-  arranger = "Ahmet Yamacı"
-  subtitle = "Afyonkarahisar"
+  title = "12 - Yüce Dağ Başında Kar Boran Boran"
+  composer = ""
+  arranger = ""
+  subtitle = ""
   tagline = ##f
 }
 
@@ -165,24 +165,21 @@ ezgiNotalar = \relative sol' {
   \key do \si-bemol
   \numericTimeSignature
   \time 2/4
-  \tempo 4 = 65
+  \tempo 4 = 60
 
   \override TextScript.padding = #1.2
   \override Fingering.direction = #DOWN
   \override Fingering.padding = #1.2
 
   \repeat volta 2 {
-    la'8-3 la16-3 sol-1 sol8 sol |
-    la16-3 sol-1 fa-1 sol-3 fa-2 mi-1 re8-0 |
-    re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'> |
-    re16 do sib la sib la16 la8 |
-    <la la mi'>8. <la la mi'>16~ <la la mi'> <la la mi'> <la la mi'>8 |
-  } \break
-  \repeat volta 2 {
-    la8-0 re16 re la'8-3 la |
-    la la la4 |
-    la8.-3\u sol16-1\n fa-2\u mi-1\n re8-0\u |
-    la'8.-3 la16~ la la la8 |
+    la8-0 mi'16 mi mi la,-0 mi'8 |
+    mi8 mi16 fa mi8 re16 mi |
+    do16-5 la-0 do-5 fa-2 mi8 re16 mi |
+    do8. re16 do8 sib32 la sib16 |
+    la8-0 mi16 fa mi8 re16 mi |
+    do16 la do fa mi8 re16 mi |
+    do8. re16 do8 sib32 la sib16 |
+    \lak 8 \lak 16 \lak 16 \lak 8 \lak 16 \lak 16 |
   }
 }
 
@@ -190,7 +187,7 @@ ezgiNotalar = \relative sol' {
   \new Staff <<
     \new Voice = "ezgi" \ezgiNotalar
     \new Lyrics \lyricsto "ezgi" {
-      \repeat unfold 30 { \skip 1 }
+      \repeat unfold 100 { \skip 1 }
       Ka ra _ hi sar ka le si yı _ kı lır _ ge lir
     }
   >>
