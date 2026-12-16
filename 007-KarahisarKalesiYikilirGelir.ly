@@ -166,7 +166,7 @@ ezgiNotalar = \relative sol' {
   \key do \si-bemol
   \numericTimeSignature
   \time 2/4
-  \tempo 4 = 70
+  \tempo 4 = 65
 
   \override TextScript.padding = #1.2
   \override Fingering.direction = #DOWN
@@ -187,7 +187,6 @@ ezgiNotalar = \relative sol' {
   }
 }
 
-% 1. Skor: Görsel Nota ve Sözler
 \score {
   \new Staff <<
     \new Voice = "ezgi" \ezgiNotalar
@@ -198,7 +197,6 @@ ezgiNotalar = \relative sol' {
   >>
 }
 
-% 2. Skor: MIDI Çıktısı (Hacklily uyumlu ses katmanları)
 \score {
   <<
     \new Staff \with {
