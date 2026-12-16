@@ -181,7 +181,7 @@ ezgiNotalar = \relative sol' {
   \repeat volta 2 {
     la8-0 re16 re la'8-3 la |
     la la la4 |
-    la8.-3 sol16-1 fa-2 mi-1 re8-0 |
+    la8.-3\u sol16-1\n fa-2\u mi-1\n re8-0\u |
     la'8.-3 la16~ la la la8 |
   }
 }
