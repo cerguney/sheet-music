@@ -160,51 +160,57 @@ turkish-glyphs = #`(
   tagline = ##f
 }
 
-% Müziği tek bir değişkene alıyoruz
-muzik = <<
-  \new Voice = "ezgi" \relative sol' {
-    \clef treble
-    \key do \si-bemol
-    \numericTimeSignature
-    \time 2/4
-    \tempo 4 = 60
+% Sadece saf notalar (Voice veya Lyrics olmadan)
+ezgiNotalar = \relative sol' {
+  \clef treble
+  \key do \si-bemol
+  \numericTimeSignature
+  \time 2/4
+  \tempo 4 = 70
 
-    \override TextScript.padding = #1.2
-    \override Fingering.direction = #DOWN
-    \override Fingering.padding = #1.2
+  \override TextScript.padding = #1.2
+  \override Fingering.direction = #DOWN
+  \override Fingering.padding = #1.2
 
-    \repeat volta 2 {
-      la'8-3 la16-3 sol-1 sol8 sol |
-      la16-3 sol-1 fa-1 sol-3 fa-2 mi-1 re8-0 |
-      re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'>
-      re16 do sib la sib la16 la8 |
-      <la la mi'>8. <la la mi'>16~ <la la mi'> <la la mi'> <la la mi'>8
-    } \break
-    \repeat volta 2 {
-      la8-0 re16 re la'8-3 la |
-      la la la4 |
-      la8.-3 sol16-1 fa-2 mi-1 re8-0 |
-      la'8.-3 la16~ la la la8
-    } 
+  \repeat volta 2 {
+    la'8-3 la16-3 sol-1 sol8 sol |
+    la16-3 sol-1 fa-1 sol-3 fa-2 mi-1 re8-0 |
+    re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'> |
+    re16 do sib la sib la16 la8 |
+    <la la mi'>8. <la la mi'>16~ <la la mi'> <la la mi'> <la la mi'>8 |
+  } \break
+  \repeat volta 2 {
+    la8-0 re16 re la'8-3 la |
+    la la la4 |
+    la8.-3 sol16-1 fa-2 mi-1 re8-0 |
+    la'8.-3 la16~ la la la8 |
   }
-
-  \new Lyrics \lyricsto "ezgi" {
-    \repeat unfold 30 { \skip 1 }
-    Ka ra _ hi sar ka le si yı _ kı lır _ ge lir
-  }
->>
-
-% 1. Skor: Sadece Görsel Nota Çıktısı (Tempo işareti görselde görünür)
-\score {
-  \new Staff \muzik
 }
 
-% 2. Skor: Sadece MIDI Ses Çıktısı (Hızı muzik içindeki \tempo'dan otomatik alır)
+% 1. Skor: Görsel Nota ve Sözler
 \score {
-  \unfoldRepeats {
+  \new Staff <<
+    \new Voice = "ezgi" \ezgiNotalar
+    \new Lyrics \lyricsto "ezgi" {
+      \repeat unfold 30 { \skip 1 }
+      Ka ra _ hi sar ka le si yı _ kı lır _ ge lir
+    }
+  >>
+}
+
+% 2. Skor: MIDI Çıktısı (Hacklily uyumlu ses katmanları)
+\score {
+  <<
     \new Staff \with {
-      midiInstrument = "banjo"
-    } \muzik
-  }
+      midiInstrument = "acoustic guitar (steel)"
+      midiMaximumVolume = #0.85
+    } { \unfoldRepeats \ezgiNotalar }
+
+    \new Staff \with {
+      midiInstrument = "harpsichord"
+      midiMaximumVolume = #0.45
+    } { \unfoldRepeats \ezgiNotalar }
+ 
+  >>
   \midi { }
 }
