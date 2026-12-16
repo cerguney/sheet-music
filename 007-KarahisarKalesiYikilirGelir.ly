@@ -184,7 +184,14 @@ ezgiNotalar = \relative sol' {
     la la la4 |
     la8.-3 sol16-1 fa-2 mi-1 re8-0 |
     la'8.-3 la16~ la la la8 |
-  }
+  } \break
+  \repeat volta 2 {
+    la8-3 la16-3 sol-1 sol8 sol |
+    la16-3 sol-1 fa-1 sol-3 fa-2 mi-1 re8-0 |
+    re16 do re mi <do do sol'>8 <do do sol'>16 <do do sol'> |
+    re16 do sib la sib la16 la8 |
+    <la la mi'>8. <la la mi'>16~ <la la mi'> <la la mi'> <la la mi'>8 |
+  } \break
 }
 
 % 1. Skor: Görsel Nota ve Sözler
