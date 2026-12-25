@@ -207,3 +207,21 @@ turkish-glyphs = #`(
       do16 re mi8\mordent do16 re mi8\mordent \bar ":|.:" re16 mi do8\mordent re16 mi do8\mordent \bar ":|.:" do16 la sibb8\mordent do16 la sibb8\mordent \bar ":|."
     }
 }
+
+\score {
+    \relative sol' {      
+      \clef treble
+      \key do \si-bemol-iki
+      \numericTimeSignature
+      \time 4/4
+
+      % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
+      \override TextScript.padding = #1.2
+
+      % Tüm parmak numaralarının (Fingering) notaya uzaklığı
+      \override Fingering.direction = #DOWN
+      \override Fingering.padding = #1.2
+
+      fa'16 mi8\mordent re16 fa16 mi8\mordent re16 \bar ":|.:" re16 do8\mordent sibb16 re16 do8\mordent sibb16 \bar ":|.:" do16 sibb8\mordent la16 do16 sibb8\mordent la16 \bar ":|."
+    }
+}
