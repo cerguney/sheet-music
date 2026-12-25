@@ -167,8 +167,8 @@ turkish-glyphs = #`(
 }
 
 \header {
-  title = "Egzersizler"
-  subtitle = "Sol  La  SiDo  Re  MiFa  Sol"
+  title = "Süslemeler"
+  subtitle = "Mi Do Si"
   tagline = ##f
 }
 
