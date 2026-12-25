@@ -173,8 +173,7 @@ turkish-glyphs = #`(
 }
 
 \score {
-    \relative sol' {
-      
+    \relative sol' {      
       \clef treble
       \key do \si-bemol-iki
       \numericTimeSignature
@@ -187,6 +186,24 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      mi'8 mi16 re mi8 mi16 re \bar ":|.:" do8 re16 sibb do8 re16 sibb \bar ":|.:" sibb8 do16 re sibb8 do16 re \bar ":|."
+      mi'8\mordent mi16 re mi8\mordent mi16 re \bar ":|.:" do8\mordent re16 sibb do8\mordent re16 sibb \bar ":|.:" sibb8\mordent do16 re sibb8\mordent do16 re \bar ":|."
+    }
+}
+
+\score {
+    \relative sol' {      
+      \clef treble
+      \key do \si-bemol-iki
+      \numericTimeSignature
+      \time 4/4
+
+      % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
+      \override TextScript.padding = #1.2
+
+      % Tüm parmak numaralarının (Fingering) notaya uzaklığı
+      \override Fingering.direction = #DOWN
+      \override Fingering.padding = #1.2
+
+      do16 re mi8\mordent do16 re mi8\mordent \bar ":|.:" re16 mi do8\mordent re16 mi do8\mordent \bar ":|.:" do16 la sibb8\mordent do16 la sibb8\mordent \bar ":|."
     }
 }
