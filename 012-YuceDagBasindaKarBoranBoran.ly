@@ -172,13 +172,13 @@ ezgiNotalar = \relative sol' {
   \override Fingering.padding = #1.2
 
   \repeat volta 2 {
-    la8-0 mi'16 mi mi la,-0 mi'8 |
-    mi8 mi16 fa mi8 re16 mi |
-    do16-5 la-0 do-5 fa-2 mi8 re16 mi |
-    do8. re16 do8 sib32 la sib16 |
-    la8-0 mi16 fa mi8 re16 mi |
-    do16 la do fa mi8 re16 mi |
-    do8. re16 do8 sib32 la sib16 |
+    la8-0 mi'16 mi mi la,-0 mi'8\mordent |
+    mi8\mordent mi16 fa mi8\mordent re16 mi |
+    do16-5 la-0 do-5 fa-2 mi8\mordent re16 mi |
+    do8.\mordent re16 do8\mordent sib32 la sib16 |
+    la8-0 mi'16 fa mi8\mordent re16 mi |
+    do16 la do fa mi8\mordent re16 mi |
+    do8.\mordent re16 do8\mordent sib32 la sib16 |
     \lak 8 \lak 16 \lak 16 \lak 8 \lak 16 \lak 16 |
   }
 }
