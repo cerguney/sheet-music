@@ -175,6 +175,9 @@ turkish-glyphs = #`(
 \score {
     \relative sol' {
       
+      \clef treble
+      \key do \si-bemol-iki
+      \numericTimeSignature
       \time 4/4
 
       % Tüm tezene oklarının (TextScript) dizeğe/notaya uzaklığı
@@ -184,56 +187,6 @@ turkish-glyphs = #`(
       \override Fingering.direction = #DOWN
       \override Fingering.padding = #1.2
 
-      mi'\u-1 fa\n-2 fad\u-3 sol\n-4 \bar ":|."
+      mi'8 mi16 re mi8 mi16 re \bar ":|.:" do8 re16 sibb do8 re16 sibb \bar ":|.:" sibb8 do16 re sibb8 do16 re \bar ":|."
     }
-}
-
-\score {
-    \relative sol' {
-      \numericTimeSignature
-      \time 8/4
-
-      \override Fingering.direction = #DOWN
-      \override Fingering.padding = #1.2
-
-      re'-0 sol-4 fad-3 sol-4 fa-2 sol-4 mi-1 sol-4 \bar ":|."
-    }
-}
-
-\score  {
-  \relative sol' {
-    \time 12/4
-
-    \override Fingering.direction = #DOWN
-    \override Fingering.padding = #1.2
-
-    la-1 sibb-2 do-5 re-0 mi-1 fa-2 sol-4 fa-2 mi-1 re-0 do-5 sibb-2 \bar ":|."
-  }
-}
-
-\score  {
-  \relative sol' {
-   \numericTimeSignature
-    \time 4/4
-
-    \override Fingering.direction = #DOWN
-    \override Fingering.padding = #1.2
-
-    fad'-3 sol-4 mi-1 fa-2 |
-    si,-2 do-4 la-1 sibb-2 | 
-    rebb-4 re-2 dod-1 do-2 |
-    si-2 do-4 la-1 sibb-2 \bar ":|."
-  }
-}
-
-\score {
-  \relative sol' {
-    \numericTimeSignature
-    \time 8/4
-
-    \override Fingering.direction = #DOWN
-    \override Fingering.padding = #1.2
-
-    mi'-1 fa-2 mi-1 sol-4 fa-2 sol-4 mi-1 sol-4 \bar ":|."
-  }
 }
